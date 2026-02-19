@@ -59,7 +59,10 @@ npm run dev
 
 ## Studio project settings
 
-In Contentstack Studio, set the project’s **base URL** (and environment/locale) to your app’s URL (e.g. `http://localhost:4000` for dev) so Live Preview and Visual Builder open the right page.
+In Contentstack Studio, set the project’s **base URL** (and environment/locale) to your app’s URL so Live Preview and Visual Builder open the right page.
+
+- **Base URL:** `http://localhost:4000` (no extra path; the app runs on port 4000).
+- **Preview URL for a composition:** must be `http://localhost:4000/studio/<composition-uid>`, e.g. `http://localhost:4000/studio/linked-sample` for the “Linked-Sample” composition. Do not use paths like `/sample-p` — they are not valid routes and will return 404.
 
 ## Build and deploy
 

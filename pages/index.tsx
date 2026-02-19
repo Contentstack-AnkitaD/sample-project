@@ -6,6 +6,8 @@ import {
 import Head from "next/head";
 import { GetServerSidePropsContext } from "next";
 import { studioClient } from "../src/studio";
+import { jsonSafe } from "../src/serialize";
+import { StudioRefreshOnSave } from "../src/StudioRefreshOnSave";
 
 interface HomeProps {
   studioProps: StudioComponentSpecOptions;
@@ -18,6 +20,7 @@ export default function Home({ studioProps, styleSheet }: HomeProps) {
       <Head>
         {styleSheet && <style dangerouslySetInnerHTML={{ __html: styleSheet }} />}
       </Head>
+      <StudioRefreshOnSave />
       <StudioComponent specOptions={studioProps} />
     </>
   );
@@ -40,7 +43,7 @@ export async function getServerSideProps(context: GetServerSidePropsContext) {
 
     return {
       props: {
-        studioProps,
+        studioProps: jsonSafe(studioProps),
         styleSheet,
       },
     };
