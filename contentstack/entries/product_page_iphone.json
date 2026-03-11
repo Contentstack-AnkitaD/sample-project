@@ -1,0 +1,23 @@
+{
+  "entry": {
+    "title": "iPhone 16e",
+    "product_name": "iPhone 16e",
+    "headline": "A new satisfying way to think about iPhone.",
+    "description": "The new iPhone 16e brings Apple Intelligence to a remarkably capable iPhone — at an extraordinary price. With a stunning 6.7-inch display, a powerful 48MP camera, and all-day battery life.",
+    "primary_cta": {
+      "title": "Buy",
+      "href": "/iphone"
+    },
+    "secondary_cta": {
+      "title": "Learn more",
+      "href": "/iphone"
+    },
+    "image": null,
+    "image_alt_text": "iPhone 16e",
+    "theme": "Dark",
+    "background_color": "#000000",
+    "price_label": "From ₹59,900.00",
+    "locale": "en-us",
+    "tags": []
+  }
+}

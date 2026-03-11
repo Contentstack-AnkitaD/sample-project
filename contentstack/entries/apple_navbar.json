@@ -1,0 +1,80 @@
+{
+  "entry": {
+    "title": "Apple India NavBar",
+    "logo_url": "https://www.apple.com/in/",
+    "nav_links": [
+      {
+        "link": {
+          "title": "Store",
+          "href": "https://www.apple.com/in/shop"
+        },
+        "_metadata": {}
+      },
+      {
+        "link": {
+          "title": "Mac",
+          "href": "https://www.apple.com/in/mac/"
+        },
+        "_metadata": {}
+      },
+      {
+        "link": {
+          "title": "iPad",
+          "href": "https://www.apple.com/in/ipad/"
+        },
+        "_metadata": {}
+      },
+      {
+        "link": {
+          "title": "iPhone",
+          "href": "https://www.apple.com/in/iphone/"
+        },
+        "_metadata": {}
+      },
+      {
+        "link": {
+          "title": "Watch",
+          "href": "https://www.apple.com/in/watch/"
+        },
+        "_metadata": {}
+      },
+      {
+        "link": {
+          "title": "AirPods",
+          "href": "https://www.apple.com/in/airpods/"
+        },
+        "_metadata": {}
+      },
+      {
+        "link": {
+          "title": "TV & Home",
+          "href": "https://www.apple.com/in/tv-home/"
+        },
+        "_metadata": {}
+      },
+      {
+        "link": {
+          "title": "Entertainment",
+          "href": "https://www.apple.com/in/entertainment/"
+        },
+        "_metadata": {}
+      },
+      {
+        "link": {
+          "title": "Accessories",
+          "href": "https://www.apple.com/in/shop/accessories"
+        },
+        "_metadata": {}
+      },
+      {
+        "link": {
+          "title": "Support",
+          "href": "https://support.apple.com/en-in"
+        },
+        "_metadata": {}
+      }
+    ],
+    "locale": "en-us",
+    "tags": []
+  }
+}

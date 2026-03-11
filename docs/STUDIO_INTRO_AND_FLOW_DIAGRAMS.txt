@@ -1,0 +1,201 @@
+================================================================================
+Studio Docs: Intro Rewrite & Setup Flow Diagrams
+================================================================================
+
+This document provides proposed copy for the Studio documentation hub
+(https://www.contentstack.com/docs/studio) and flow diagrams for the SSR and CSR
+setup guides.
+
+  SSR: https://www.contentstack.com/docs/studio/set-up-studio-for-a-ssr-project
+  CSR: https://www.contentstack.com/docs/studio/set-up-studio-for-a-csr-project
+
+--------------------------------------------------------------------------------
+1. REWRITTEN INTRODUCTION FOR THE STUDIO HUB PAGE
+--------------------------------------------------------------------------------
+
+Current (minimal) intro on the hub is short and generic. Below are two options:
+a short version for the hero and a full version for the page body.
+
+--------
+Option A: Short intro (hero / first paragraph)
+--------
+
+  Studio is a visual web experience builder that lets developers, designers,
+  and content teams build pages together—without handing off static mockups or
+  writing every layout by hand.
+
+  You register your React components once in code. Editors compose pages in a
+  drag-and-drop canvas and bind fields to your CMS. Your app fetches the
+  composition and renders it with the same components—so what they design is
+  what ships, with full control over performance, SEO, and your design system.
+
+  Studio fits into your existing stack: use it with Next.js (SSR or CSR), your
+  Contentstack content, and optional Figma and CLI workflows. Build faster,
+  keep governance, and ship consistent experiences.
+
+--------
+Option B: Full intro (page body, professional yet interesting)
+--------
+
+  What is Studio?
+
+  Studio is Contentstack's visual experience builder. It sits between your
+  codebase and your content: developers define reusable components and connect
+  the app to Contentstack; editors arrange those components on a canvas and
+  connect fields to entries. The result is a composition—a structured
+  description of the page (layout, components, and data bindings)—that your app
+  fetches and renders at request time.
+
+  Why use it?
+
+  • Less back-and-forth: Design and content live in one place. No "recreate
+    this in code" or out-of-sync PDFs.
+  • Governed flexibility: Only the components you register are available;
+    tokens and bindings keep branding and data consistent.
+  • Real runtime: Compositions render in your actual app (Next.js, React,
+    etc.), so you get real performance, SEO, and behavior—not a separate
+    preview engine.
+  • Live Preview & Visual Builder: Editors see changes in context; optional
+    refetch-on-save keeps the preview in sync.
+
+  Who is it for?
+
+  • Developers set up the project, register components, and wire SSR or CSR.
+  • Designers can sync components from Figma and manage design tokens.
+  • Content teams build and update pages in the canvas and bind content to
+    components.
+
+  What you need: A Contentstack stack (with Live Preview if you want in-context
+  editing), a Studio project linked to that stack, and a front-end app using
+  the Studio React SDK. From there, choose Set up for SSR or Set up for CSR
+  and follow the flow.
+
+--------
+Optional one-line taglines
+--------
+
+  • "Visual page builder that uses your React components and Contentstack
+     content."
+  • "Build pages in a canvas. Render them in your app."
+
+--------------------------------------------------------------------------------
+2. FLOW DIAGRAM: SET UP STUDIO FOR A SSR PROJECT
+--------------------------------------------------------------------------------
+
+Use this after the intro or before "Install the Required SDKs" on:
+https://www.contentstack.com/docs/studio/set-up-studio-for-a-ssr-project
+
+Caption: End-to-end SSR flow: from prerequisites and SDK install through
+stack/Studio init, server-side fetch and style extraction, to rendering with
+StudioComponent.
+
+  ┌─────────────────────────────────────────────────────────────────────────┐
+  │ PREREQUISITES                                                            │
+  │  • Contentstack stack (Live Preview enabled)                             │
+  │  • Studio project with at least one published composition               │
+  └───────────────────────────────────┬─────────────────────────────────────┘
+                                      │
+                                      ▼
+  ┌─────────────────────────────────────────────────────────────────────────┐
+  │ INSTALL & TOKENS                                                         │
+  │  1. npm i @contentstack/studio-react @contentstack/delivery-sdk           │
+  │  2. In stack: Tokens → Delivery Token → Create Preview Token → Generate  │
+  └───────────────────────────────────┬─────────────────────────────────────┘
+                                      │
+                                      ▼
+  ┌─────────────────────────────────────────────────────────────────────────┐
+  │ INITIALIZE (e.g. src/studio.ts)                                          │
+  │  • contentstack.stack({ apiKey, deliveryToken, environment, live_preview })│
+  │  • studioSdk.init({ stackSdk: stack })  →  studioClient                  │
+  └───────────────────────────────────┬─────────────────────────────────────┘
+                                      │
+                                      ▼
+  ┌─────────────────────────────────────────────────────────────────────────┐
+  │ SSR PAGE (getServerSideProps or App Router server component)             │
+  │  1. Get compositionUid (e.g. from env or route) + searchQuery           │
+  │  2. studioClient.fetchCompositionData({ compositionUid, searchQuery })   │
+  │  3. extractStyles(spec)  →  styleSheet                                  │
+  │  4. Return { studioProps, styleSheet } (serialize for client if App Router)│
+  └───────────────────────────────────┬─────────────────────────────────────┘
+                                      │
+                                      ▼
+  ┌─────────────────────────────────────────────────────────────────────────┐
+  │ RENDER (client)                                                          │
+  │  • Inject styleSheet into <Head> or <style>                              │
+  │  • <StudioComponent specOptions={studioProps} />                         │
+  │  (Ensure custom components are registered before first render.)          │
+  └─────────────────────────────────────────────────────────────────────────┘
+
+--------------------------------------------------------------------------------
+3. FLOW DIAGRAM: SET UP STUDIO FOR A CSR PROJECT
+--------------------------------------------------------------------------------
+
+Use this after the intro or before "Install the Required SDKs" on:
+https://www.contentstack.com/docs/studio/set-up-studio-for-a-csr-project
+
+Caption: End-to-end CSR flow: prerequisites and SDK install, one-time stack
+and Studio init in the entry point, then per-page or per-route fetch with
+useCompositionData and render with StudioComponent.
+
+  ┌─────────────────────────────────────────────────────────────────────────┐
+  │ PREREQUISITES                                                            │
+  │  • Contentstack stack (Live Preview enabled)                              │
+  │  • Studio project linked to stack                                        │
+  └───────────────────────────────────┬─────────────────────────────────────┘
+                                      │
+                                      ▼
+  ┌─────────────────────────────────────────────────────────────────────────┐
+  │ INSTALL & TOKENS                                                         │
+  │  1. npm i @contentstack/studio-react @contentstack/delivery-sdk          │
+  │  2. Stack → Tokens → Delivery Token → Create Preview Token → Generate   │
+  └───────────────────────────────────┬─────────────────────────────────────┘
+                                      │
+                                      ▼
+  ┌─────────────────────────────────────────────────────────────────────────┐
+  │ INITIALIZE (before any composition renders)                               │
+  │  • Create stack (apiKey, deliveryToken, environment, live_preview)      │
+  │  • studioSdk.init({ stackSdk })                                         │
+  │  • Import config in entry point (e.g. import './studio')                 │
+  └───────────────────────────────────┬─────────────────────────────────────┘
+                                      │
+                                      ▼
+  ┌─────────────────────────────────────────────────────────────────────────┐
+  │ RUNTIME (e.g. App or page component)                                     │
+  │  • useCompositionData({ compositionUid: 'page' }) or useCompositionData({ url })│
+  │  • Get specOptions, isLoading, error, hasSpec                            │
+  │  • If !hasSpec / loading / error → show fallback UI                      │
+  │  • Else → <StudioComponent specOptions={specOptions} />                  │
+  └─────────────────────────────────────────────────────────────────────────┘
+
+--------------------------------------------------------------------------------
+4. SIDE-BY-SIDE: SSR VS CSR AT A GLANCE
+--------------------------------------------------------------------------------
+
+Aspect            | SSR (Set up for SSR)           | CSR (Set up for CSR)
+------------------|---------------------------------|----------------------------------
+Where spec is     | Server (getServerSideProps or   | Client (useCompositionData in
+fetched           | App Router server component)    | React)
+When styles       | Extracted on server; injected   | Handled by SDK / app (no separate
+applied           | in initial HTML                 | extract step in typical CSR)
+Best for          | SEO, fast first paint,          | SPAs, dynamic routes, client-only
+                  | Next.js SSR/SSG                 | apps
+Registration      | Call registerComponents in      | Same; ensure registration runs
+                  | client before StudioComponent   | before first render
+
+  SSR: https://www.contentstack.com/docs/studio/set-up-studio-for-a-ssr-project
+  CSR: https://www.contentstack.com/docs/studio/set-up-studio-for-a-csr-project
+
+--------------------------------------------------------------------------------
+5. HOW TO USE THIS IN THE OFFICIAL DOCS
+--------------------------------------------------------------------------------
+
+  • Studio hub: Replace or expand the current intro with Option A (short) and/or
+    Option B (full). Add the one-line tagline in nav or meta if desired.
+  • SSR setup page: Insert the SSR flow diagram (Mermaid or image/ASCII) near
+    the top with the caption. Optionally add the SSR vs CSR table row.
+  • CSR setup page: Insert the CSR flow diagram the same way with the caption.
+    Optionally link to the SSR guide or add the comparison table.
+  • If the docs don't render Mermaid: Use Mermaid Live (https://mermaid.live/)
+    to export PNG/SVG and embed; keep ASCII in a "Text version" for accessibility.
+
+================================================================================

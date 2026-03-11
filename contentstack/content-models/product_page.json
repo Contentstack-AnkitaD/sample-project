@@ -1,0 +1,133 @@
+{
+  "content_type": {
+    "title": "Product Page",
+    "uid": "product_page",
+    "description": "Full product landing page with hero section, description, pricing, CTAs, and product image.",
+    "schema": [
+      {
+        "display_name": "Title",
+        "uid": "title",
+        "data_type": "text",
+        "mandatory": true,
+        "unique": true,
+        "multiple": false,
+        "non_localizable": false,
+        "field_metadata": { "_default": true, "version": 3 }
+      },
+      {
+        "display_name": "Product Name",
+        "uid": "product_name",
+        "data_type": "text",
+        "mandatory": true,
+        "multiple": false,
+        "unique": false,
+        "non_localizable": false,
+        "field_metadata": { "default_value": "", "version": 3 }
+      },
+      {
+        "display_name": "Headline",
+        "uid": "headline",
+        "data_type": "text",
+        "mandatory": false,
+        "multiple": false,
+        "unique": false,
+        "non_localizable": false,
+        "field_metadata": { "default_value": "", "version": 3 }
+      },
+      {
+        "display_name": "Description",
+        "uid": "description",
+        "data_type": "text",
+        "mandatory": false,
+        "multiple": false,
+        "unique": false,
+        "non_localizable": false,
+        "field_metadata": { "default_value": "", "multiline": true, "version": 3 }
+      },
+      {
+        "display_name": "Primary CTA",
+        "uid": "primary_cta",
+        "data_type": "link",
+        "mandatory": false,
+        "multiple": false,
+        "unique": false,
+        "non_localizable": false,
+        "field_metadata": { "default_value": { "title": "", "url": "" } }
+      },
+      {
+        "display_name": "Secondary CTA",
+        "uid": "secondary_cta",
+        "data_type": "link",
+        "mandatory": false,
+        "multiple": false,
+        "unique": false,
+        "non_localizable": false,
+        "field_metadata": { "default_value": { "title": "", "url": "" } }
+      },
+      {
+        "display_name": "Image",
+        "uid": "image",
+        "data_type": "file",
+        "mandatory": false,
+        "multiple": false,
+        "unique": false,
+        "non_localizable": false,
+        "field_metadata": { "description": "", "rich_text_type": "standard" }
+      },
+      {
+        "display_name": "Image Alt Text",
+        "uid": "image_alt_text",
+        "data_type": "text",
+        "mandatory": false,
+        "multiple": false,
+        "unique": false,
+        "non_localizable": false,
+        "field_metadata": { "default_value": "", "version": 3 }
+      },
+      {
+        "display_name": "Theme",
+        "uid": "theme",
+        "data_type": "text",
+        "display_type": "dropdown",
+        "enum": {
+          "advanced": false,
+          "choices": [
+            { "value": "Dark" },
+            { "value": "Light" }
+          ]
+        },
+        "mandatory": false,
+        "multiple": false,
+        "unique": false,
+        "non_localizable": false,
+        "field_metadata": { "default_value": "Dark", "version": 3 }
+      },
+      {
+        "display_name": "Background Color",
+        "uid": "background_color",
+        "data_type": "text",
+        "mandatory": false,
+        "multiple": false,
+        "unique": false,
+        "non_localizable": false,
+        "field_metadata": { "default_value": "", "version": 3 }
+      },
+      {
+        "display_name": "Price Label",
+        "uid": "price_label",
+        "data_type": "text",
+        "mandatory": false,
+        "multiple": false,
+        "unique": false,
+        "non_localizable": false,
+        "field_metadata": { "default_value": "", "version": 3 }
+      }
+    ],
+    "options": {
+      "singleton": false,
+      "is_page": true,
+      "url_pattern": "/:title",
+      "url_prefix": "/"
+    }
+  }
+}

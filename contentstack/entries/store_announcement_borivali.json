@@ -1,0 +1,14 @@
+{
+  "entry": {
+    "title": "Apple Borivali Opening",
+    "label": "Apple Borivali",
+    "headline": "Opens on 26 February.",
+    "cta_label": "Learn more",
+    "cta_href": "https://www.apple.com/in/retail/borivali/",
+    "background_color": "#f5f5f7",
+    "text_color": "#1d1d1f",
+    "image": null,
+    "image_alt": "Apple Borivali store"
+  },
+  "_content_type_uid": "store_announcement"
+}

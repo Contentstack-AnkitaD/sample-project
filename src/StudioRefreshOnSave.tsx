@@ -1,13 +1,11 @@
 "use client";
 
-import { useRouter } from "next/router";
+import { useRouter } from "next/navigation";
 import { useEffect } from "react";
 
 /**
- * Listens for Studio "refetch-spec" (fired after Save). When the preview gets
- * the spec from the parent via postMessage, it can show placeholders instead of
- * resolved entry values. Triggering a full page refetch re-runs getServerSideProps
- * so the canvas shows the same server-fetched, resolved data as after a manual refresh.
+ * Listens for Studio "refetch-spec" (fired after Save). Triggers a full page
+ * refresh via router.refresh() so the server component re-fetches composition data.
  */
 export function StudioRefreshOnSave() {
   const router = useRouter();
@@ -17,14 +15,17 @@ export function StudioRefreshOnSave() {
 
     let cancelled = false;
     let off: (() => void) | undefined;
-    import("@contentstack/studio-client").then(({ composableStudioEventEmitter }) => {
-      if (cancelled || !composableStudioEventEmitter?.on) return;
-      const handler = () => {
-        router.replace(router.asPath, undefined, { scroll: false });
-      };
-      composableStudioEventEmitter.on("refetch-spec", handler);
-      off = () => composableStudioEventEmitter.off?.("refetch-spec", handler);
-    });
+    import("@contentstack/studio-client").then(
+      ({ composableStudioEventEmitter }) => {
+        if (cancelled || !composableStudioEventEmitter?.on) return;
+        const handler = () => {
+          router.refresh();
+        };
+        composableStudioEventEmitter.on("refetch-spec", handler);
+        off = () =>
+          composableStudioEventEmitter.off?.("refetch-spec", handler);
+      }
+    );
     return () => {
       cancelled = true;
       off?.();

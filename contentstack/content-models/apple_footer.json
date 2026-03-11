@@ -1,0 +1,146 @@
+{
+  "content_type": {
+    "title": "Apple Footer",
+    "uid": "apple_footer",
+    "description": "Multi-column footer with categorised links, footnotes, copyright, and country/region selector.",
+    "schema": [
+      {
+        "display_name": "Title",
+        "uid": "title",
+        "data_type": "text",
+        "mandatory": true,
+        "unique": true,
+        "multiple": false,
+        "non_localizable": false,
+        "field_metadata": {
+          "_default": true,
+          "version": 3
+        }
+      },
+      {
+        "display_name": "Columns",
+        "uid": "columns",
+        "data_type": "group",
+        "mandatory": false,
+        "multiple": true,
+        "non_localizable": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "Footer link columns. Each column has a heading and a list of links."
+        },
+        "schema": [
+          {
+            "display_name": "Heading",
+            "uid": "heading",
+            "data_type": "text",
+            "mandatory": true,
+            "multiple": false,
+            "unique": false,
+            "non_localizable": false,
+            "field_metadata": {
+              "default_value": "",
+              "version": 3
+            }
+          },
+          {
+            "display_name": "Links",
+            "uid": "links",
+            "data_type": "group",
+            "mandatory": false,
+            "multiple": true,
+            "non_localizable": false,
+            "unique": false,
+            "field_metadata": {},
+            "schema": [
+              {
+                "display_name": "Label",
+                "uid": "label",
+                "data_type": "text",
+                "mandatory": true,
+                "multiple": false,
+                "unique": false,
+                "non_localizable": false,
+                "field_metadata": {
+                  "default_value": "",
+                  "version": 3
+                }
+              },
+              {
+                "display_name": "URL",
+                "uid": "href",
+                "data_type": "text",
+                "mandatory": false,
+                "multiple": false,
+                "unique": false,
+                "non_localizable": false,
+                "field_metadata": {
+                  "default_value": "",
+                  "version": 3
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "display_name": "Footnotes",
+        "uid": "footnotes",
+        "data_type": "text",
+        "mandatory": false,
+        "multiple": true,
+        "unique": false,
+        "non_localizable": false,
+        "field_metadata": {
+          "description": "Legal footnotes shown above the link columns.",
+          "default_value": "",
+          "multiline": true,
+          "version": 3
+        }
+      },
+      {
+        "display_name": "Copyright",
+        "uid": "copyright",
+        "data_type": "text",
+        "mandatory": false,
+        "multiple": false,
+        "unique": false,
+        "non_localizable": false,
+        "field_metadata": {
+          "description": "Copyright line shown at the bottom.",
+          "default_value": "",
+          "version": 3
+        }
+      },
+      {
+        "display_name": "Country Label",
+        "uid": "country_label",
+        "data_type": "text",
+        "mandatory": false,
+        "multiple": false,
+        "unique": false,
+        "non_localizable": false,
+        "field_metadata": {
+          "default_value": "India",
+          "version": 3
+        }
+      },
+      {
+        "display_name": "Country URL",
+        "uid": "country_href",
+        "data_type": "text",
+        "mandatory": false,
+        "multiple": false,
+        "unique": false,
+        "non_localizable": false,
+        "field_metadata": {
+          "default_value": "https://www.apple.com/choose-country-region/",
+          "version": 3
+        }
+      }
+    ],
+    "options": {
+      "singleton": true,
+      "is_page": false
+    }
+  }
+}

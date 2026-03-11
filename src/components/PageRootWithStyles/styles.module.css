@@ -1,0 +1,81 @@
+.cs_design_2315_325 {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.image_container {
+  width: 2208px;
+  height: 1240px;
+  border-radius: 0px;
+  overflow: hidden;
+  margin: 0;
+  max-width: 100%;
+}
+
+.responsive_image {
+  width: 2208px;
+  height: 1240px;
+  display: block;
+  object-fit: cover;
+  border-radius: 0px;
+  max-width: 100%;
+}
+
+/* Tablet Styles */
+@media (max-width: 1024px) {
+  .cs_design_2315_325 {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .image_container {
+    width: 100%;
+    height: auto;
+    border-radius: 0px;
+    overflow: hidden;
+    margin: 0;
+    aspect-ratio: 2208 / 1240;
+  }
+
+  .responsive_image {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 0px;
+  }
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .cs_design_2315_325 {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .image_container {
+    width: 100%;
+    height: auto;
+    border-radius: 0px;
+    overflow: hidden;
+    margin: 0;
+    aspect-ratio: 2208 / 1240;
+  }
+
+  .responsive_image {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 0px;
+  }
+}

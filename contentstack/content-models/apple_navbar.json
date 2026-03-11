@@ -1,0 +1,82 @@
+{
+  "content_type": {
+    "title": "Apple NavBar",
+    "uid": "apple_navbar",
+    "description": "Sticky top navigation bar with Apple logo and product links.",
+    "schema": [
+      {
+        "display_name": "Title",
+        "uid": "title",
+        "data_type": "text",
+        "mandatory": true,
+        "unique": true,
+        "multiple": false,
+        "non_localizable": false,
+        "field_metadata": {
+          "_default": true,
+          "version": 3
+        }
+      },
+      {
+        "display_name": "Logo URL",
+        "uid": "logo_href",
+        "data_type": "text",
+        "mandatory": false,
+        "multiple": false,
+        "unique": false,
+        "non_localizable": false,
+        "field_metadata": {
+          "description": "URL the Apple logo links to.",
+          "default_value": "https://www.apple.com/in/",
+          "version": 3
+        }
+      },
+      {
+        "display_name": "Nav Links",
+        "uid": "nav_links",
+        "data_type": "group",
+        "mandatory": false,
+        "multiple": true,
+        "non_localizable": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "Navigation links displayed in the navbar."
+        },
+        "schema": [
+          {
+            "display_name": "Label",
+            "uid": "label",
+            "data_type": "text",
+            "mandatory": true,
+            "multiple": false,
+            "unique": false,
+            "non_localizable": false,
+            "field_metadata": {
+              "description": "Display text for the link.",
+              "default_value": "",
+              "version": 3
+            }
+          },
+          {
+            "display_name": "URL",
+            "uid": "href",
+            "data_type": "text",
+            "mandatory": false,
+            "multiple": false,
+            "unique": false,
+            "non_localizable": false,
+            "field_metadata": {
+              "description": "Link destination URL.",
+              "default_value": "",
+              "version": 3
+            }
+          }
+        ]
+      }
+    ],
+    "options": {
+      "singleton": true,
+      "is_page": false
+    }
+  }
+}

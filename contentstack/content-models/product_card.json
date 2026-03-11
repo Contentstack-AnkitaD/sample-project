@@ -1,0 +1,115 @@
+{
+  "content_type": {
+    "title": "Product Card",
+    "uid": "product_card",
+    "description": "A single product showcase card used inside Product Duo rows. Contains product name, tagline, CTAs, image, and theme settings.",
+    "schema": [
+      {
+        "display_name": "Title",
+        "uid": "title",
+        "data_type": "text",
+        "mandatory": true,
+        "unique": true,
+        "field_metadata": {
+          "description": "Internal entry title."
+        }
+      },
+      {
+        "display_name": "Product Name",
+        "uid": "product_name",
+        "data_type": "text",
+        "mandatory": true,
+        "field_metadata": {
+          "description": "Product name displayed as the card heading."
+        }
+      },
+      {
+        "display_name": "Tagline",
+        "uid": "tagline",
+        "data_type": "text",
+        "mandatory": false,
+        "field_metadata": {
+          "description": "Short marketing tagline."
+        }
+      },
+      {
+        "display_name": "Description",
+        "uid": "description",
+        "data_type": "text",
+        "mandatory": false,
+        "field_metadata": {
+          "description": "Optional supporting text.",
+          "multiline": true
+        }
+      },
+      {
+        "display_name": "Primary CTA Label",
+        "uid": "primary_cta_label",
+        "data_type": "text",
+        "mandatory": false
+      },
+      {
+        "display_name": "Primary CTA URL",
+        "uid": "primary_cta_href",
+        "data_type": "text",
+        "mandatory": false
+      },
+      {
+        "display_name": "Secondary CTA Label",
+        "uid": "secondary_cta_label",
+        "data_type": "text",
+        "mandatory": false
+      },
+      {
+        "display_name": "Secondary CTA URL",
+        "uid": "secondary_cta_href",
+        "data_type": "text",
+        "mandatory": false
+      },
+      {
+        "display_name": "Product Image",
+        "uid": "image",
+        "data_type": "file",
+        "mandatory": false,
+        "field_metadata": {
+          "description": "Product image displayed in the card."
+        }
+      },
+      {
+        "display_name": "Image Alt Text",
+        "uid": "image_alt",
+        "data_type": "text",
+        "mandatory": false
+      },
+      {
+        "display_name": "Theme",
+        "uid": "theme",
+        "data_type": "text",
+        "mandatory": false,
+        "enum": {
+          "advanced": false,
+          "choices": [
+            { "value": "dark" },
+            { "value": "light" }
+          ]
+        },
+        "field_metadata": {
+          "default_value": "light"
+        }
+      },
+      {
+        "display_name": "Background Color",
+        "uid": "background_color",
+        "data_type": "text",
+        "mandatory": false,
+        "field_metadata": {
+          "description": "Override background color (CSS)."
+        }
+      }
+    ],
+    "options": {
+      "singleton": false,
+      "is_page": false
+    }
+  }
+}

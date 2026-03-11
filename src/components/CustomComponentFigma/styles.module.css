@@ -1,0 +1,73 @@
+.sectionContainer {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.cs23117 {
+  position: relative;
+  width: 100%;
+  max-width: 257px;
+  height: 128px;
+  margin: 0;
+}
+
+.rectangleContainer {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(165, 154, 244, 1);
+  border-radius: 0px;
+  margin: 0;
+}
+
+.textContent {
+  position: absolute;
+  left: 54px;
+  top: 42px;
+  width: 159px;
+  height: 49px;
+  font-size: 14px;
+  font-family: 'Droid Sans', sans-serif;
+  font-weight: 400;
+  letter-spacing: 0%;
+  line-height: 16px;
+  text-transform: none;
+  text-align: left;
+  color: rgba(0, 0, 0, 1);
+  margin: 0;
+}
+
+/* Tablet Styles */
+@media (max-width: 1024px) and (min-width: 768px) {
+  .cs23117 {
+    max-width: 300px;
+    height: 140px;
+  }
+
+  .textContent {
+    left: 60px;
+    top: 45px;
+    font-size: 15px;
+    line-height: 18px;
+  }
+}
+
+/* Mobile Styles */
+@media (max-width: 767px) {
+  .cs23117 {
+    max-width: 100%;
+    height: auto;
+    min-height: 128px;
+  }
+
+  .textContent {
+    left: 20px;
+    top: 50%;
+    width: auto;
+    right: 20px;
+    transform: translateY(-50%);
+  }
+}

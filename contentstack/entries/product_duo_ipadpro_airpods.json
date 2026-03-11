@@ -1,0 +1,34 @@
+{
+  "entry": {
+    "title": "Row — iPad Pro & AirPods Pro",
+    "cards": [
+      {
+        "product_name": "iPad Pro",
+        "tagline": "Advanced AI performance and game-changing capabilities.",
+        "description": "",
+        "primary_cta_label": "Learn more",
+        "primary_cta_href": "https://www.apple.com/in/ipad-pro/",
+        "secondary_cta_label": "Buy",
+        "secondary_cta_href": "https://www.apple.com/in/shop/goto/ipad_pro/select",
+        "image": null,
+        "image_alt": "iPad Pro",
+        "theme": "dark",
+        "background_color": "#000000"
+      },
+      {
+        "product_name": "AirPods Pro 3",
+        "tagline": "The world's best in-ear Active Noise Cancellation.",
+        "description": "",
+        "primary_cta_label": "Learn more",
+        "primary_cta_href": "https://www.apple.com/in/airpods-pro/",
+        "secondary_cta_label": "Buy",
+        "secondary_cta_href": "https://www.apple.com/in/shop/goto/buy_airpods/airpods_pro_3",
+        "image": null,
+        "image_alt": "AirPods Pro 3",
+        "theme": "light",
+        "background_color": "#f5f5f7"
+      }
+    ]
+  },
+  "_content_type_uid": "product_duo"
+}

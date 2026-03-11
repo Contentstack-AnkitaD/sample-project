@@ -1,0 +1,12 @@
+{
+  "entry": {
+    "title": "Education Pricing Promo",
+    "message": "Save on Mac and iPad with education pricing.* Plus get up to 12 months of No Cost EMI on selected models for a limited time.**",
+    "link": {
+      "title": "Shop",
+      "href": "https://www.apple.com/in-edu/store"
+    },
+    "background_color": "#f5f5f7",
+    "text_color": "#1d1d1f"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "content_type": {
+    "title": "Promo Banner",
+    "uid": "promo_banner",
+    "description": "Slim promotional banner for announcements, offers, or campaigns. Displayed as a full-width strip at the top of the page.",
+    "schema": [
+      {
+        "display_name": "Title",
+        "uid": "title",
+        "data_type": "text",
+        "mandatory": true,
+        "unique": true,
+        "multiple": false,
+        "non_localizable": false,
+        "field_metadata": {
+          "_default": true,
+          "version": 3
+        }
+      },
+      {
+        "display_name": "Message",
+        "uid": "message",
+        "data_type": "text",
+        "mandatory": true,
+        "multiple": false,
+        "unique": false,
+        "non_localizable": false,
+        "field_metadata": {
+          "description": "The promotional message displayed in the banner.",
+          "default_value": "",
+          "version": 3
+        }
+      },
+      {
+        "display_name": "Link",
+        "uid": "link",
+        "data_type": "link",
+        "mandatory": false,
+        "multiple": false,
+        "unique": false,
+        "non_localizable": false,
+        "field_metadata": {
+          "description": "CTA link displayed after the message.",
+          "default_value": {
+            "title": "",
+            "url": ""
+          }
+        }
+      },
+      {
+        "display_name": "Background Color",
+        "uid": "background_color",
+        "data_type": "text",
+        "mandatory": false,
+        "multiple": false,
+        "unique": false,
+        "non_localizable": false,
+        "field_metadata": {
+          "description": "CSS color for the banner background (default: #f5f5f7).",
+          "default_value": "#f5f5f7",
+          "version": 3
+        }
+      },
+      {
+        "display_name": "Text Color",
+        "uid": "text_color",
+        "data_type": "text",
+        "mandatory": false,
+        "multiple": false,
+        "unique": false,
+        "non_localizable": false,
+        "field_metadata": {
+          "description": "CSS color for the banner text (default: #1d1d1f).",
+          "default_value": "#1d1d1f",
+          "version": 3
+        }
+      }
+    ],
+    "options": {
+      "singleton": false,
+      "is_page": false
+    }
+  }
+}

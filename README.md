@@ -49,6 +49,25 @@ npm run dev
 - **`src/studio.ts`** – Contentstack stack and Studio SDK client (Delivery + Live Preview).
 - **`pages/index.tsx`** – Homepage: fetches one composition in `getServerSideProps` and renders it with `StudioComponent` + extracted styles.
 - **`pages/studio/[[...slug]].tsx`** – Dynamic route: uses path (or query) to choose composition UID and render it via Studio.
+- **`src/studioComponents.ts`** – Registers custom Studio components used by landing pages.
+- **`src/components/LandingHero.tsx`** – Custom hero component.
+- **`src/components/FeatureGrid.tsx`** – Custom features grid component.
+
+## Building a landing page with custom Studio components
+
+This project now includes two custom components registered for Studio:
+
+- `landing-hero`
+- `feature-grid`
+
+Use them to build your landing page in Studio and bind props to content entries:
+
+1. Open the composition whose UID matches `NEXT_PUBLIC_STUDIO_COMPOSITION_UID`.
+2. Add **Landing Hero** and **Feature Grid** from the **Landing Page** section.
+3. For each prop (title, description, items, image, etc.), use Studio's binding UI to connect to fields from your custom content model entries.
+4. Save and publish, then open `/` to see SSR output.
+
+These components are registered in both `/` and `/studio/[...slug]`, so the same setup works in Studio preview and in server-rendered pages.
 
 ## How it works
 

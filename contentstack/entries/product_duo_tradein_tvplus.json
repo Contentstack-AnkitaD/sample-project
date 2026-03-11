@@ -1,0 +1,34 @@
+{
+  "entry": {
+    "title": "Row — Trade In & Apple TV+",
+    "cards": [
+      {
+        "product_name": "Apple Trade In",
+        "tagline": "Upgrade and save. It's that easy.",
+        "description": "",
+        "primary_cta_label": "Get your estimate",
+        "primary_cta_href": "https://www.apple.com/in/shop/goto/trade_in",
+        "secondary_cta_label": "",
+        "secondary_cta_href": "",
+        "image": null,
+        "image_alt": "Apple Trade In",
+        "theme": "light",
+        "background_color": "#f5f5f7"
+      },
+      {
+        "product_name": "Apple TV+",
+        "tagline": "Stream hit Apple Originals on every screen.",
+        "description": "",
+        "primary_cta_label": "Stream now",
+        "primary_cta_href": "https://tv.apple.com/in",
+        "secondary_cta_label": "",
+        "secondary_cta_href": "",
+        "image": null,
+        "image_alt": "Apple TV+",
+        "theme": "dark",
+        "background_color": "#000000"
+      }
+    ]
+  },
+  "_content_type_uid": "product_duo"
+}

@@ -1,0 +1,87 @@
+{
+  "content_type": {
+    "title": "Apple India Page",
+    "uid": "apple_india_page",
+    "description": "Page-level content type that assembles the Apple India landing page from modular blocks (promo banner, product hero, product duo rows, store announcements).",
+    "schema": [
+      {
+        "display_name": "Title",
+        "uid": "title",
+        "data_type": "text",
+        "mandatory": true,
+        "unique": true,
+        "field_metadata": {
+          "description": "Page title for SEO and internal identification."
+        }
+      },
+      {
+        "display_name": "URL",
+        "uid": "url",
+        "data_type": "text",
+        "mandatory": true,
+        "field_metadata": {
+          "description": "URL path for this page (e.g. '/' or '/in')."
+        }
+      },
+      {
+        "display_name": "SEO Description",
+        "uid": "seo_description",
+        "data_type": "text",
+        "mandatory": false,
+        "field_metadata": {
+          "multiline": true,
+          "description": "Meta description for search engines."
+        }
+      },
+      {
+        "display_name": "Page Sections",
+        "uid": "page_sections",
+        "data_type": "blocks",
+        "mandatory": true,
+        "field_metadata": {
+          "description": "Ordered list of page sections. Add and reorder blocks to compose the page."
+        },
+        "blocks": [
+          {
+            "title": "Promo Banner",
+            "uid": "promo_banner",
+            "reference_to": "promo_banner",
+            "automate": {
+              "value_type": "reference"
+            }
+          },
+          {
+            "title": "Product Hero",
+            "uid": "product_hero",
+            "reference_to": "product_hero",
+            "automate": {
+              "value_type": "reference"
+            }
+          },
+          {
+            "title": "Product Duo",
+            "uid": "product_duo",
+            "reference_to": "product_duo",
+            "automate": {
+              "value_type": "reference"
+            }
+          },
+          {
+            "title": "Store Announcement",
+            "uid": "store_announcement",
+            "reference_to": "store_announcement",
+            "automate": {
+              "value_type": "reference"
+            }
+          }
+        ]
+      }
+    ],
+    "options": {
+      "singleton": false,
+      "is_page": true,
+      "url_pattern": "/:title",
+      "url_prefix": "/"
+    }
+  }
+}

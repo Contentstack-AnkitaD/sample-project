@@ -1,0 +1,17 @@
+{
+  "entry": {
+    "title": "Hero — iPhone 16e",
+    "product_name": "iPhone 16e",
+    "tagline": "Say hello to the latest generation of iPhone.",
+    "description": "",
+    "primary_cta_label": "Learn more",
+    "primary_cta_href": "https://www.apple.com/in/iphone/",
+    "secondary_cta_label": "Shop iPhone",
+    "secondary_cta_href": "https://www.apple.com/in/shop/goto/buy_iphone",
+    "image": null,
+    "image_alt": "iPhone 16e",
+    "theme": "dark",
+    "background_color": "#000000"
+  },
+  "_content_type_uid": "product_hero"
+}

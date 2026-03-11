@@ -1,0 +1,34 @@
+{
+  "entry": {
+    "title": "Row — Apple Watch & Black Unity",
+    "cards": [
+      {
+        "product_name": "Apple Watch Series 11",
+        "tagline": "The ultimate watch for a healthy life.",
+        "description": "",
+        "primary_cta_label": "Learn more",
+        "primary_cta_href": "https://www.apple.com/in/apple-watch-series-11/",
+        "secondary_cta_label": "Buy",
+        "secondary_cta_href": "https://www.apple.com/in/shop/goto/buy_watch/apple_watch_series_11",
+        "image": null,
+        "image_alt": "Apple Watch Series 11",
+        "theme": "dark",
+        "background_color": "#000000"
+      },
+      {
+        "product_name": "Black Unity Collection",
+        "tagline": "The new Black Unity band. Inspired by the power of connection.",
+        "description": "",
+        "primary_cta_label": "Shop",
+        "primary_cta_href": "https://www.apple.com/in/shop/goto/product/MHUK4",
+        "secondary_cta_label": "",
+        "secondary_cta_href": "",
+        "image": null,
+        "image_alt": "Apple Watch Black Unity band",
+        "theme": "dark",
+        "background_color": "#000000"
+      }
+    ]
+  },
+  "_content_type_uid": "product_duo"
+}

@@ -23,13 +23,30 @@ function getStackInstance() {
       "API key for Stack is required. Set NEXT_PUBLIC_CONTENTSTACK_API_KEY (and other Contentstack env vars) in your deployment environment."
     );
   }
+  // Host must be hostname:port only (no scheme). Full URLs can make the SDK resolve "http" as hostname → ENOTFOUND.
+  const appUrl =
+    process.env.NEXT_PUBLIC_APP_URL ||
+    (typeof process.env.VERCEL_URL === "string" && process.env.VERCEL_URL
+      ? `https://${process.env.VERCEL_URL}`
+      : "http://localhost:4000");
+  const host = (() => {
+    try {
+      const u = new URL(appUrl);
+      return u.port ? `${u.hostname}:${u.port}` : u.hostname;
+    } catch {
+      return "localhost:4000";
+    }
+  })();
+  console.info(" ## host", host);
   stackInstance = contentstack.stack({
     apiKey,
     deliveryToken,
+    host: "dev22-cdn.csnonprod.com",
     environment,
     live_preview: {
       preview_token: previewToken,
       enable: true,
+      host,
     },
   });
   return stackInstance;

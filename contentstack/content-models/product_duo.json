@@ -1,0 +1,110 @@
+{
+  "content_type": {
+    "title": "Product Duo",
+    "uid": "product_duo",
+    "description": "A row of two side-by-side product cards in Apple's signature grid layout. References Product Card entries.",
+    "schema": [
+      {
+        "display_name": "Title",
+        "uid": "title",
+        "data_type": "text",
+        "mandatory": true,
+        "unique": true,
+        "field_metadata": {
+          "description": "Internal entry title for this row (e.g. 'Row — iPad Air & MacBook Pro')."
+        }
+      },
+      {
+        "display_name": "Cards",
+        "uid": "cards",
+        "data_type": "group",
+        "mandatory": true,
+        "multiple": true,
+        "field_metadata": {
+          "description": "Array of product card data (typically 2 cards per row)."
+        },
+        "schema": [
+          {
+            "display_name": "Product Name",
+            "uid": "product_name",
+            "data_type": "text",
+            "mandatory": true
+          },
+          {
+            "display_name": "Tagline",
+            "uid": "tagline",
+            "data_type": "text",
+            "mandatory": false
+          },
+          {
+            "display_name": "Description",
+            "uid": "description",
+            "data_type": "text",
+            "mandatory": false,
+            "field_metadata": { "multiline": true }
+          },
+          {
+            "display_name": "Primary CTA Label",
+            "uid": "primary_cta_label",
+            "data_type": "text",
+            "mandatory": false
+          },
+          {
+            "display_name": "Primary CTA URL",
+            "uid": "primary_cta_href",
+            "data_type": "text",
+            "mandatory": false
+          },
+          {
+            "display_name": "Secondary CTA Label",
+            "uid": "secondary_cta_label",
+            "data_type": "text",
+            "mandatory": false
+          },
+          {
+            "display_name": "Secondary CTA URL",
+            "uid": "secondary_cta_href",
+            "data_type": "text",
+            "mandatory": false
+          },
+          {
+            "display_name": "Product Image",
+            "uid": "image",
+            "data_type": "file",
+            "mandatory": false
+          },
+          {
+            "display_name": "Image Alt Text",
+            "uid": "image_alt",
+            "data_type": "text",
+            "mandatory": false
+          },
+          {
+            "display_name": "Theme",
+            "uid": "theme",
+            "data_type": "text",
+            "mandatory": false,
+            "enum": {
+              "advanced": false,
+              "choices": [
+                { "value": "dark" },
+                { "value": "light" }
+              ]
+            },
+            "field_metadata": { "default_value": "light" }
+          },
+          {
+            "display_name": "Background Color",
+            "uid": "background_color",
+            "data_type": "text",
+            "mandatory": false
+          }
+        ]
+      }
+    ],
+    "options": {
+      "singleton": false,
+      "is_page": false
+    }
+  }
+}

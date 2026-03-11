@@ -1,0 +1,213 @@
+{
+  "entry": {
+    "title": "Apple India Homepage",
+    "url": "/",
+    "seo_description": "Explore the latest iPhone, iPad, Mac, Apple Watch, AirPods, and more. Shop accessories, get support, and learn about Apple India.",
+    "page_sections": [
+      {
+        "promo_banner": {
+          "message": "Save on Mac and iPad with education pricing.* Plus get up to 12 months of No Cost EMI on selected models for a limited time.**",
+          "link": {
+            "title": "Shop",
+            "href": "https://www.apple.com/in-edu/store"
+          },
+          "background_color": "#f5f5f7",
+          "text_color": "#1d1d1f"
+        }
+      },
+      {
+        "product_hero": {
+          "product_name": "iPhone 16e",
+          "tagline": "Say hello to the latest generation of iPhone.",
+          "description": "",
+          "primary_cta": {
+            "title": "Learn more",
+            "href": "https://www.apple.com/in/iphone/"
+          },
+          "secondary_cta": {
+            "title": "Shop iPhone",
+            "href": "https://www.apple.com/in/shop/goto/buy_iphone"
+          },
+          "image": null,
+          "image_alt_text": "iPhone 16e",
+          "theme": "Dark",
+          "background_color": "#000000"
+        }
+      },
+      {
+        "product_duo": {
+          "cards": [
+            {
+              "product_name": "iPad Air",
+              "tagline": "Now supercharged by the M3 chip.",
+              "description": "",
+              "primary_cta": {
+                "title": "Learn more",
+                "href": "https://www.apple.com/in/ipad-air/"
+              },
+              "secondary_cta": {
+                "title": "Buy",
+                "href": "https://www.apple.com/in/shop/goto/buy_ipad/ipad_air"
+              },
+              "image": null,
+              "image_alt_text": "iPad Air with M3 chip",
+              "theme": "Light",
+              "background_color": "#f5f5f7"
+            },
+            {
+              "product_name": "MacBook Pro",
+              "tagline": "Supercharged by M5.",
+              "description": "",
+              "primary_cta": {
+                "title": "Learn more",
+                "href": "https://www.apple.com/in/macbook-pro/"
+              },
+              "secondary_cta": {
+                "title": "Buy",
+                "href": "https://www.apple.com/in/shop/goto/buy_mac/macbook_pro/14_inch"
+              },
+              "image": null,
+              "image_alt_text": "MacBook Pro with M5 chip",
+              "theme": "Dark",
+              "background_color": "#000000"
+            }
+          ]
+        }
+      },
+      {
+        "store_announcement": {
+          "label": "Apple Borivali",
+          "headline": "Opens on 26 February.",
+          "cta": {
+            "title": "Learn more",
+            "href": "https://www.apple.com/in/retail/borivali/"
+          },
+          "background_color": "#f5f5f7",
+          "text_color": "#1d1d1f",
+          "image": null,
+          "image_alt_text": "Apple Borivali store"
+        }
+      },
+      {
+        "product_duo": {
+          "cards": [
+            {
+              "product_name": "Apple Watch Series 11",
+              "tagline": "The ultimate watch for a healthy life.",
+              "description": "",
+              "primary_cta": {
+                "title": "Learn more",
+                "href": "https://www.apple.com/in/apple-watch-series-11/"
+              },
+              "secondary_cta": {
+                "title": "Buy",
+                "href": "https://www.apple.com/in/shop/goto/buy_watch/apple_watch_series_11"
+              },
+              "image": null,
+              "image_alt_text": "Apple Watch Series 11",
+              "theme": "Dark",
+              "background_color": "#000000"
+            },
+            {
+              "product_name": "Black Unity Collection",
+              "tagline": "The new Black Unity band. Inspired by the power of connection.",
+              "description": "",
+              "primary_cta": {
+                "title": "Shop",
+                "href": "https://www.apple.com/in/shop/goto/product/MHUK4"
+              },
+              "secondary_cta": {
+                "title": "",
+                "href": ""
+              },
+              "image": null,
+              "image_alt_text": "Apple Watch Black Unity band",
+              "theme": "Dark",
+              "background_color": "#000000"
+            }
+          ]
+        }
+      },
+      {
+        "product_duo": {
+          "cards": [
+            {
+              "product_name": "iPad Pro",
+              "tagline": "Advanced AI performance and game-changing capabilities.",
+              "description": "",
+              "primary_cta": {
+                "title": "Learn more",
+                "href": "https://www.apple.com/in/ipad-pro/"
+              },
+              "secondary_cta": {
+                "title": "Buy",
+                "href": "https://www.apple.com/in/shop/goto/ipad_pro/select"
+              },
+              "image": null,
+              "image_alt_text": "iPad Pro",
+              "theme": "Dark",
+              "background_color": "#000000"
+            },
+            {
+              "product_name": "AirPods Pro 3",
+              "tagline": "The world's best in-ear Active Noise Cancellation.",
+              "description": "",
+              "primary_cta": {
+                "title": "Learn more",
+                "href": "https://www.apple.com/in/airpods-pro/"
+              },
+              "secondary_cta": {
+                "title": "Buy",
+                "href": "https://www.apple.com/in/shop/goto/buy_airpods/airpods_pro_3"
+              },
+              "image": null,
+              "image_alt_text": "AirPods Pro 3",
+              "theme": "Light",
+              "background_color": "#f5f5f7"
+            }
+          ]
+        }
+      },
+      {
+        "product_duo": {
+          "cards": [
+            {
+              "product_name": "Apple Trade In",
+              "tagline": "Upgrade and save. It's that easy.",
+              "description": "",
+              "primary_cta": {
+                "title": "Get your estimate",
+                "href": "https://www.apple.com/in/shop/goto/trade_in"
+              },
+              "secondary_cta": {
+                "title": "",
+                "href": ""
+              },
+              "image": null,
+              "image_alt_text": "Apple Trade In",
+              "theme": "Light",
+              "background_color": "#f5f5f7"
+            },
+            {
+              "product_name": "Apple TV+",
+              "tagline": "Stream hit Apple Originals on every screen.",
+              "description": "",
+              "primary_cta": {
+                "title": "Stream now",
+                "href": "https://tv.apple.com/in"
+              },
+              "secondary_cta": {
+                "title": "",
+                "href": ""
+              },
+              "image": null,
+              "image_alt_text": "Apple TV+",
+              "theme": "Dark",
+              "background_color": "#000000"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

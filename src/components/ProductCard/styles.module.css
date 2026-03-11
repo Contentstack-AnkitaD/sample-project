@@ -1,0 +1,250 @@
+.productCard {
+  background-color: rgba(247, 247, 247, 1);
+  border-radius: 8px;
+  padding: 24px;
+  width: calc(33.333% - 32px);
+}
+
+@media (max-width: 1024px) {
+  .productCard {
+    width: calc(50% - 16px);
+  }
+}
+
+@media (max-width: 768px) {
+  .productCard {
+    width: 100%;
+  }
+}
+
+.badgeNew {
+  font-size: 25px;
+  color: rgba(47, 107, 226, 1);
+  margin-bottom: 16px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.phoneImageContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 32px 0;
+  min-height: 300px;
+}
+
+.phoneImageWrapper {
+  position: relative;
+  width: 316px;
+  height: 392px;
+  border-radius: 8px;
+}
+
+.phoneImageWrapperGreen {
+  background-color: rgba(135, 164, 168, 1);
+}
+
+.phoneImageWrapperDark {
+  background-color: rgba(0, 0, 0, 1);
+}
+
+.phoneDevice {
+  position: absolute;
+  top: 18px;
+  left: 4px;
+  width: 297px;
+  height: 373px;
+  background-color: rgba(248, 248, 248, 1);
+  border-radius: 4px;
+}
+
+.phoneScreen {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 4px;
+}
+
+.phoneScreenPurple {
+  background: linear-gradient(135deg, rgba(234, 217, 252, 1) 0%, rgba(226, 163, 248, 1) 50%, rgba(183, 177, 232, 1) 100%);
+}
+
+.phoneScreenBlue {
+  background: linear-gradient(135deg, rgba(52, 102, 239, 1) 0%, rgba(220, 77, 92, 1) 40%, rgba(240, 165, 86, 1) 70%, rgba(66, 137, 135, 1) 100%);
+}
+
+.phoneCamera {
+  position: absolute;
+  top: 9px;
+  left: 10px;
+  width: 44px;
+  height: 82px;
+  background-color: rgba(50, 53, 61, 1);
+  border-radius: 8px;
+}
+
+.phoneCameraInner {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 39px;
+  height: 77px;
+  background-color: rgba(97, 116, 115, 1);
+  border-radius: 6px;
+}
+
+.productTitle {
+  font-size: 44px;
+  color: rgba(191, 191, 191, 1);
+  margin-bottom: 16px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+@media (max-width: 1024px) {
+  .productTitle {
+    font-size: 36px;
+  }
+}
+
+.productColor {
+  font-size: 24px;
+  color: rgba(60, 60, 60, 1);
+  margin-bottom: 24px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+@media (max-width: 1024px) {
+  .productColor {
+    font-size: 20px;
+  }
+}
+
+.colorOptions {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  align-items: center;
+}
+
+.colorCircle {
+  width: 37px;
+  height: 37px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.colorPurple {
+  background-color: rgba(183, 177, 232, 1);
+}
+
+.colorDark {
+  background-color: rgba(74, 78, 87, 1);
+}
+
+.colorGreen {
+  background-color: rgba(135, 164, 168, 1);
+}
+
+.colorNavy {
+  background-color: rgba(26, 56, 127, 1);
+}
+
+.colorTeal {
+  background-color: rgba(122, 154, 133, 1);
+}
+
+.storageOption {
+  display: inline-block;
+  padding: 18px 24px;
+  border: 2px solid rgba(0, 0, 0, 1);
+  background-color: rgba(248, 248, 248, 1);
+  border-radius: 8px;
+  font-size: 24px;
+  color: rgba(1, 1, 1, 1);
+  margin-bottom: 24px;
+  cursor: pointer;
+  font-weight: 400;
+}
+
+@media (max-width: 1024px) {
+  .storageOption {
+    padding: 14px 20px;
+    font-size: 20px;
+  }
+}
+
+.productPrice {
+  font-size: 31px;
+  color: rgba(3, 3, 3, 1);
+  margin-bottom: 12px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+@media (max-width: 1024px) {
+  .productPrice {
+    font-size: 26px;
+  }
+}
+
+.productMrp {
+  font-size: 27px;
+  color: rgba(114, 114, 114, 1);
+  margin-bottom: 32px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+@media (max-width: 1024px) {
+  .productMrp {
+    font-size: 22px;
+  }
+}
+
+.buttonBuy {
+  width: 100%;
+  padding: 27px;
+  background-color: rgba(0, 0, 0, 1);
+  color: rgba(253, 253, 253, 1);
+  border: none;
+  border-radius: 8px;
+  font-size: 29px;
+  cursor: pointer;
+  margin-bottom: 16px;
+  font-weight: 400;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+}
+
+@media (max-width: 1024px) {
+  .buttonBuy {
+    padding: 22px;
+    font-size: 24px;
+  }
+}
+
+.buttonLearn {
+  width: 100%;
+  padding: 26px;
+  background-color: rgba(248, 248, 248, 1);
+  color: rgba(0, 0, 0, 1);
+  border: 2px solid rgba(0, 0, 0, 1);
+  border-radius: 8px;
+  font-size: 23px;
+  cursor: pointer;
+  font-weight: 400;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+}
+
+@media (max-width: 1024px) {
+  .buttonLearn {
+    padding: 20px;
+    font-size: 20px;
+  }
+}

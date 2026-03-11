@@ -1,0 +1,86 @@
+{
+  "content_type": {
+    "title": "Store Announcement",
+    "uid": "store_announcement",
+    "description": "Full-width announcement banner for store openings, events, or campaigns. Features a label, headline, CTA, and optional image.",
+    "schema": [
+      {
+        "display_name": "Title",
+        "uid": "title",
+        "data_type": "text",
+        "mandatory": true,
+        "unique": true,
+        "field_metadata": {
+          "description": "Internal entry title."
+        }
+      },
+      {
+        "display_name": "Label",
+        "uid": "label",
+        "data_type": "text",
+        "mandatory": false,
+        "field_metadata": {
+          "description": "Small label text above the headline (e.g. 'Apple Borivali')."
+        }
+      },
+      {
+        "display_name": "Headline",
+        "uid": "headline",
+        "data_type": "text",
+        "mandatory": true,
+        "field_metadata": {
+          "description": "Main announcement headline (e.g. 'Opens on 26 February.')."
+        }
+      },
+      {
+        "display_name": "CTA Label",
+        "uid": "cta_label",
+        "data_type": "text",
+        "mandatory": false
+      },
+      {
+        "display_name": "CTA URL",
+        "uid": "cta_href",
+        "data_type": "text",
+        "mandatory": false
+      },
+      {
+        "display_name": "Background Color",
+        "uid": "background_color",
+        "data_type": "text",
+        "mandatory": false,
+        "field_metadata": {
+          "default_value": "#f5f5f7"
+        }
+      },
+      {
+        "display_name": "Text Color",
+        "uid": "text_color",
+        "data_type": "text",
+        "mandatory": false,
+        "field_metadata": {
+          "default_value": "#1d1d1f"
+        }
+      },
+      {
+        "display_name": "Image",
+        "uid": "image",
+        "data_type": "file",
+        "mandatory": false,
+        "field_metadata": {
+          "description": "Optional image (e.g. store exterior photo)."
+        }
+      },
+      {
+        "display_name": "Image Alt Text",
+        "uid": "image_alt",
+        "data_type": "text",
+        "mandatory": false
+      }
+    ],
+    "options": {
+      "singleton": false,
+      "is_page": false
+    }
+  }
+}

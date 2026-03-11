@@ -1,0 +1,131 @@
+{
+  "content_type": {
+    "title": "Product Hero",
+    "uid": "product_hero",
+    "description": "Full-width hero section that spotlights a single product with large typography, tagline, CTAs, and an optional product image.",
+    "schema": [
+      {
+        "display_name": "Title",
+        "uid": "title",
+        "data_type": "text",
+        "mandatory": true,
+        "unique": true,
+        "field_metadata": {
+          "description": "Internal title for the entry."
+        }
+      },
+      {
+        "display_name": "Product Name",
+        "uid": "product_name",
+        "data_type": "text",
+        "mandatory": true,
+        "field_metadata": {
+          "description": "Name of the product displayed in large heading (e.g. 'iPhone 16e')."
+        }
+      },
+      {
+        "display_name": "Tagline",
+        "uid": "tagline",
+        "data_type": "text",
+        "mandatory": false,
+        "field_metadata": {
+          "description": "Short tagline below the product name."
+        }
+      },
+      {
+        "display_name": "Description",
+        "uid": "description",
+        "data_type": "text",
+        "mandatory": false,
+        "field_metadata": {
+          "description": "Optional longer description text.",
+          "multiline": true
+        }
+      },
+      {
+        "display_name": "Primary CTA Label",
+        "uid": "primary_cta_label",
+        "data_type": "text",
+        "mandatory": false,
+        "field_metadata": {
+          "description": "Label for the primary call-to-action (e.g. 'Learn more')."
+        }
+      },
+      {
+        "display_name": "Primary CTA URL",
+        "uid": "primary_cta_href",
+        "data_type": "text",
+        "mandatory": false,
+        "field_metadata": {
+          "description": "URL for the primary CTA."
+        }
+      },
+      {
+        "display_name": "Secondary CTA Label",
+        "uid": "secondary_cta_label",
+        "data_type": "text",
+        "mandatory": false,
+        "field_metadata": {
+          "description": "Label for the secondary call-to-action (e.g. 'Buy')."
+        }
+      },
+      {
+        "display_name": "Secondary CTA URL",
+        "uid": "secondary_cta_href",
+        "data_type": "text",
+        "mandatory": false,
+        "field_metadata": {
+          "description": "URL for the secondary CTA."
+        }
+      },
+      {
+        "display_name": "Product Image",
+        "uid": "image",
+        "data_type": "file",
+        "mandatory": false,
+        "field_metadata": {
+          "description": "Hero product image."
+        }
+      },
+      {
+        "display_name": "Image Alt Text",
+        "uid": "image_alt",
+        "data_type": "text",
+        "mandatory": false,
+        "field_metadata": {
+          "description": "Accessibility alt text for the product image."
+        }
+      },
+      {
+        "display_name": "Theme",
+        "uid": "theme",
+        "data_type": "text",
+        "mandatory": false,
+        "enum": {
+          "advanced": false,
+          "choices": [
+            { "value": "dark" },
+            { "value": "light" }
+          ]
+        },
+        "field_metadata": {
+          "description": "Visual theme — dark (black bg, white text) or light (gray bg, dark text).",
+          "default_value": "dark"
+        }
+      },
+      {
+        "display_name": "Background Color",
+        "uid": "background_color",
+        "data_type": "text",
+        "mandatory": false,
+        "field_metadata": {
+          "description": "Override background color (CSS). Leave empty to use theme default."
+        }
+      }
+    ],
+    "options": {
+      "singleton": false,
+      "is_page": false
+    }
+  }
+}

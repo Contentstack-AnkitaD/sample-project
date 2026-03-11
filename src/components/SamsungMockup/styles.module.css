@@ -1,0 +1,45 @@
+@import url(https://fonts.googleapis.com/css2?family=Inter:wght@400&display=swap);
+
+.csDesign23153 {
+  --primary-font: 'Inter', sans-serif;
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.csDesign23153 * {
+  box-sizing: border-box;
+}
+
+.rootContainer {
+  width: 100%;
+  max-width: 2208px;
+  background-color: rgba(248, 248, 248, 1);
+  padding: 0;
+  margin: 0 auto;
+}
+
+.productsGrid {
+  display: flex;
+  flex-direction: row;
+  gap: 48px;
+  padding: 48px 104px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 1024px) {
+  .productsGrid {
+    gap: 32px;
+    padding: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .productsGrid {
+    flex-direction: column;
+    gap: 24px;
+    padding: 24px;
+  }
+}
