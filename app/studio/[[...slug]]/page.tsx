@@ -11,9 +11,9 @@ export async function generateMetadata({
   params: Promise<{ slug?: string[] }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const compositionUid =
-    slug?.[0] ?? process.env.NEXT_PUBLIC_STUDIO_COMPOSITION_UID ?? "page";
-  return { title: `Studio: ${compositionUid}` };
+  const label =
+    slug?.[0] ?? process.env.NEXT_PUBLIC_STUDIO_COMPOSITION_UID ?? "preview";
+  return { title: `Studio: ${label}` };
 }
 
 export default async function StudioPage({
@@ -30,9 +30,15 @@ export default async function StudioPage({
     slug?.[0] ??
     (resolvedSearchParams.uid as string | undefined) ??
     process.env.NEXT_PUBLIC_STUDIO_COMPOSITION_UID ??
-    "page";
+    undefined;
 
-  const data = await fetchComposition(compositionUid, resolvedSearchParams);
+  // Studio preview supports both UID-based (free-form / section compositions)
+  // and URL-based routing. When no UID is resolvable, fall back to "/" so the
+  // SDK can still find a page composition by its stored URL.
+  const data = await fetchComposition(
+    { compositionUid, url: compositionUid ? undefined : "/" },
+    resolvedSearchParams
+  );
 
   if (!data) {
     notFound();

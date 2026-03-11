@@ -10,7 +10,14 @@
   },
   "dependencies": {
     "@contentstack/delivery-sdk": "^4.11.0",
-    "@contentstack/studio-react": "^1.0.0",
+    "@contentstack/studio-client": "file:../composable-studio-sdk/packages/studio-client",
+    "@contentstack/studio-core": "file:../composable-studio-sdk/packages/studio-core",
+    "@contentstack/studio-internal": "file:../composable-studio-sdk/packages/studio-internal",
+    "@contentstack/studio-message-types": "file:../composable-studio-sdk/packages/studio-message-types",
+    "@contentstack/studio-messenger": "file:../composable-studio-sdk/packages/studio-messenger",
+    "@contentstack/studio-react": "file:../composable-studio-sdk/packages/studio-react",
+    "@contentstack/studio-react-components": "file:../composable-studio-sdk/packages/studio-react-components",
+    "@contentstack/studio-registry": "file:../composable-studio-sdk/packages/studio-registry",
     "next": "14.2.20",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
