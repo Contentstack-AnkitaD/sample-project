@@ -18,9 +18,9 @@ export default async function HomePage({
 }) {
   const resolvedSearchParams = await searchParams;
   const compositionUid =
-    (process.env.NEXT_PUBLIC_STUDIO_COMPOSITION_UID as string) || "page";
+    (process.env.NEXT_PUBLIC_STUDIO_COMPOSITION_UID as string) || undefined;
 
-  const data = await fetchComposition(compositionUid, resolvedSearchParams);
+  const data = await fetchComposition({ url: "/", compositionUid }, resolvedSearchParams);
 
   console.info(" ## data", data);
 

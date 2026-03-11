@@ -5,14 +5,6 @@ import type { Metadata } from "next";
 
 export const dynamic = "force-dynamic";
 
-const SLUG_TO_COMPOSITION: Record<string, string> = {
-  iphone: "iphone-page",
-  mac: "mac-page",
-  ipad: "ipad-page",
-  watch: "watch-page",
-  airpods: "airpods-page",
-};
-
 export async function generateMetadata({
   params,
 }: {
@@ -35,12 +27,11 @@ export default async function DynamicPage({
   const { slug } = await params;
   const resolvedSearchParams = await searchParams;
 
-  const compositionUid =
-    SLUG_TO_COMPOSITION[slug[0]] ??
-    (resolvedSearchParams.uid as string | undefined) ??
-    slug[0];
+  const url = `/${slug.join("/")}`;
+  // Allow an explicit UID override via ?uid= (e.g. from studio preview links).
+  const compositionUid = resolvedSearchParams.uid as string | undefined;
 
-  const data = await fetchComposition(compositionUid, resolvedSearchParams);
+  const data = await fetchComposition({ url, compositionUid }, resolvedSearchParams);
 
   if (!data) {
     notFound();
