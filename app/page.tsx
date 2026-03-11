@@ -22,7 +22,6 @@ export default async function HomePage({
 
   const data = await fetchComposition({ url: "/", compositionUid }, resolvedSearchParams);
 
-  console.info(" ## data", data);
 
   if (!data) {
     notFound();

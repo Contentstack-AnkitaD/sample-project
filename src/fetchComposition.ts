@@ -34,7 +34,6 @@ export async function fetchComposition(
   const compositionUid = activeComposableUid ?? query.compositionUid;
 
   try {
-    console.log("[fetchComposition]", { url, compositionUid, searchParams });
 
     // Build the query for the SDK: prefer URL-based lookup, fall back to UID.
     const sdkQuery =

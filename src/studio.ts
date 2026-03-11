@@ -37,7 +37,6 @@ function getStackInstance() {
       return "localhost:4000";
     }
   })();
-  console.info(" ## host", host);
   stackInstance = contentstack.stack({
     apiKey,
     deliveryToken,
